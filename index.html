@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Project Udaan — Brain Quest</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bgOrb o1"></div><div class="bgOrb o2"></div><div class="bgOrb o3"></div>
+
+<section id="home" class="screen landing">
+<div class="landingCard">
+  <div class="badge">🚀 AICTE • PROJECT UDAAN</div>
+  <div class="rocketBig">🚀</div>
+  <h1>PROJECT UDAAN</h1>
+  <h2>Learn • Play • Think • Grow</h2>
+  <p class="muted">An interactive learning adventure created by AI/ML & Robotics students.</p>
+
+  <div class="manager">
+    <div class="sectionHead"><span>👥 TEAM CONTROL</span><span class="hint">Add or remove teams manually</span></div>
+    <div class="addRow">
+      <input id="teamInput" placeholder="Type team name and press ADD..." maxlength="30">
+      <button id="addHome" class="btn primary">＋ ADD TEAM</button>
+      <button id="removeHome" class="btn danger">− REMOVE TEAM</button>
+    </div>
+    <div id="homeTeams" class="teamPills"></div>
+  </div>
+
+  <div class="tableBox">
+    <div class="sectionHead"><span>🎮 GAME TABLE — SERIAL ORDER</span><span class="hint">Finish each game to unlock the next</span></div>
+    <div id="gameTable" class="table"></div>
+  </div>
+
+  <div class="launchRow">
+    <button id="launch" class="launch">🚀 START PROJECT UDAAN</button>
+    <button id="homeTheme" class="btn round">🌙</button>
+    <button id="homeSound" class="btn round">🔊</button>
+    <button id="homeFull" class="btn round">⛶</button>
+  </div>
+  <p id="homeStatus" class="muted center">Add your teams, then start Game 1.</p>
+</div>
+</section>
+
+<section id="game" class="screen hide">
+<header class="top">
+  <div class="brand"><div class="brandRocket">🚀</div><div><div class="eyebrow">PROJECT UDAAN • AICTE</div><h1>Brain Quest</h1></div></div>
+  <div class="progress"><span id="progressText">GAME 1 / 5</span><div class="bar"><div id="progressFill"></div></div></div>
+  <div class="topActions"><div class="score">⭐ <span id="activeScore">0</span></div><button id="theme" class="topBtn">🌙</button><button id="sound" class="topBtn">🔊</button><button id="full" class="topBtn">⛶</button></div>
+</header>
+
+<div class="main">
+<aside class="rail">
+  <div class="railTitle">🗺️ SERIAL GAME JOURNEY</div>
+  <div id="railGames" class="railGames"></div>
+  <div class="teamArea">
+    <div class="sectionHead"><span>👥 TEAMS</span></div>
+    <div id="liveTeams" class="teamsLive"></div>
+    <div class="teamButtons"><button id="addLive" class="teamBtn">＋ ADD</button><button id="removeLive" class="teamBtn danger">− REMOVE</button></div>
+  </div>
+</aside>
+
+<main class="arena">
+  <div class="hero">
+    <div><div id="mission" class="mission">GAME 01</div><h2 id="gameTitle"></h2><p id="skill"></p></div>
+    <div class="timerBox"><div id="timer" class="timer">10</div><small>SECONDS</small></div>
+  </div>
+  <div id="question" class="question"></div>
+  <div class="controls"><button id="startQ" class="btn primary">▶ START QUESTION</button><button id="reveal" class="btn">👀 REVEAL</button><button id="nextQ" class="btn primary">➡ NEXT QUESTION</button></div>
+  <div id="status" class="status">Game ready.</div>
+  <div class="leaderBox"><div class="leaderHead"><h3>🏆 LIVE LEADERBOARD</h3><button id="reset" class="btn">↻ RESET</button></div><div id="leader" class="leader"></div></div>
+</main>
+</div>
+</section>
+
+<div id="gameEnd" class="overlay hide">
+  <div class="endCard">
+    <div class="trophy">🏆</div>
+    <div class="mission">MISSION COMPLETE</div>
+    <h1 id="endTitle">Game Complete</h1>
+    <p class="muted">This leaderboard is locked in for the completed game.</p>
+    <div id="finalScores"></div>
+    <div class="endActions"><button id="nextGame" class="launch">🚀 NEXT GAME</button><button id="homeBtn" class="btn">🏠 GAME TABLE</button></div>
+  </div>
+</div>
+
+<div id="celebrate" class="celebrate hide"><div class="celebrateCard"><div class="celebrateEmoji">🎉</div><h2 id="celebrateTitle">CORRECT!</h2><p id="celebrateText"></p></div></div>
+<script src="script.js"></script>
+</body>
+</html>
